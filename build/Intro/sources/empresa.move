@@ -1,4 +1,4 @@
-module mi_empresa::empresa {
+module 0x0::empresa {
     // Importa tipos y funciones para manejo de strings y mapas tipo diccionario
     use std::string::{String, utf8, append};
     use sui::vec_map::{Self, VecMap};
